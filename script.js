@@ -1,5 +1,7 @@
+validMoves = ["r", "p", "s"]
+
+
 function userInput() {
-    validMoves = ["r", "p", "s"]
     while (true) {
         userMove = prompt("Please Enter: 'R/P/S'").trim().split(" ")[0].toLowerCase()
         if (!validMoves.includes(userMove)) {
@@ -11,5 +13,7 @@ function userInput() {
     return userMove
 }
 
-
-playerMove = userInput()
+function getComputerChoice() {
+    computerMove = validMoves[Math.floor((Math.random() * 3))]
+    return listMoves
+}
